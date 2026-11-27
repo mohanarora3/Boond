@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  Built for the WeMakeDevs × AWS <i>Environmental Hacks</i> (Bharat Builds Tour), track <b>Heat and Water</b>.
+  Built for <b>Code for a Billion</b> — the Bharat Agentic-AI Hackathon 2026 by <a href="https://codeforindia.org/hackathon">Code for India</a>, impact area <b>Clean Water</b>.
 </p>
 
 ---
