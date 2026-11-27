@@ -6,10 +6,10 @@
 
 ## 0. Context
 
-- **Event:** WeMakeDevs × AWS *Environmental Hacks* (Bharat Builds Tour). Track: **Heat and Water**.
-- **Judged on:** idea & impact, built on AWS, design & usability, execution ("one feature that works beats five that almost do"), and a **3-minute recorded demo video**.
+- **Event:** *Code for a Billion* — Bharat Agentic-AI Hackathon 2026, by [Code for India](https://codeforindia.org/hackathon). Impact area: **Clean Water**.
+- **Judged on:** size of the problem, severity of the problem, quality of the solution, and **proven impact** (real deployment data), 25% each. Submission needs a public repo, a clear README, and a **2–3 minute demo video or live link**.
 - **Hard rules:**
-  - Must use at least one AWS open-source tool **or** be deployed on AWS. We do both: **Strands Agents SDK** (open source) + deployment on **AWS** (Lambda, API Gateway, DynamoDB, S3, Bedrock, Amplify, EventBridge, SNS).
+  - Open source (Apache-2.0 or MIT) and **deployed on any cloud**. Boond deploys on **AWS** (Lambda, API Gateway, DynamoDB, S3, Bedrock, Amplify, EventBridge, SNS) with the **Strands Agents SDK** (open source).
   - All code must be written during the event. **Do not copy code from other repos.** Commit early and often so git history matches the event dates.
 
 ## 1. Product in one line
